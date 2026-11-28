@@ -3,3 +3,5 @@ obj/
 *.user
 *.suo
 *.log
+/agent/releases/TimeControl.Agent.pdb
+TimeControl.Agent.WinForms.csproj
